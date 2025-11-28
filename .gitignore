@@ -1,19 +1,26 @@
-
-
-
-
 # Node modules
 node_modules/
 
 # Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 *.log
 
-# Build folders
-dist/
+# Test coverage
 coverage/
+
+# Build output (if you add builds later)
+dist/
+build/
 
 # Environment files
 .env
+.env.local
 
+# VSCode settings
+.vscode/
 
-
+# OS files
+.DS_Store
+Thumbs.db
